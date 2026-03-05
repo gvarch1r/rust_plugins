@@ -1,26 +1,28 @@
 # Rust Oxide/uMod Plugins
 
+
+
 ---
 
 ## Плагины
 
-| Плагин | Аналог | Описание |
-| :--- | :--- | :--- |
-| **GatherMultiplier** | Gather Manager | Множители сбора, права, `/gather` |
-| **PassiveRegeneration** | Passive Regeneration ($10) | Реген HP вне боя, CUI |
-| **KitCooldown** | Rust Kits | Киты с кулдаунами |
-| **FriendlyFire** | Friendly Fire | Урон по тиммейтам |
-| **HomeTeleport** | NTeleportation | `/sethome`, `/home`, блок в бою |
-| **StackSize** | Stack Size Controller | Стаки per-item |
-| **AutoDoors** | Auto Doors | Авто-двери |
-| **DeathMessages** | Better Chat | Сообщения о смерти |
-| **WelcomeMessage** | Welcome Panel ($17) | Приветствия при входе |
-| **RaidProtection** | Raid Time | Защита по времени |
-| **Vanish** | Vanish | Невидимость для админов |
-| **KillStreak** | KillStreak | Награды за киллстрик |
-| **ChatPrefix** | Better Chat | Префиксы в чате |
-| **AdminGive** | Give | `/give shortname amount [player]` |
-| **SpawnTeleport** | NTeleportation | `/spawn` с кулдауном |
+| Плагин | Описание |
+| :--- | :--- |
+| **GatherMultiplier** | Множители сбора, права, `/gather` |
+| **PassiveRegeneration** | Реген HP вне боя, CUI |
+| **KitCooldown** | Киты с кулдаунами |
+| **FriendlyFire** | Урон по тиммейтам |
+| **HomeTeleport** | `/sethome`, `/home`, блок в бою |
+| **StackSize** | Стаки per-item |
+| **AutoDoors** | Авто-двери |
+| **DeathMessages** | Сообщения о смерти |
+| **WelcomeMessage** | Приветствия при входе |
+| **RaidProtection** | Защита по времени |
+| **Vanish** | Невидимость для админов |
+| **KillStreak** | Награды за киллстрик |
+| **ChatPrefix** | Префиксы в чате |
+| **AdminGive** | `/give shortname amount [player]` |
+| **SpawnTeleport** | `/spawn` с кулдауном |
 
 ---
 

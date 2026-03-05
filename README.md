@@ -1,6 +1,7 @@
 # Rust Oxide/uMod Plugins
 
-
+Портфолио разработчика плагинов для Rust (Oxide/uMod).  
+26 плагинов (базовые, продвинутые, админ-инструменты).
 
 ---
 
@@ -23,6 +24,17 @@
 | **ChatPrefix** | Префиксы в чате |
 | **AdminGive** | `/give shortname amount [player]` |
 | **SpawnTeleport** | `/spawn` с кулдауном |
+| **PlayerStats** | K/D, playtime, `/stats`, `/top` |
+| **RaidAlert** | Уведомление при рейде базы |
+| **SimpleShop** | Магазин за scrap, `/shop`, `/buy`, `/sell` |
+| **LevelSystem** | XP за kills/gather/craft, уровни, награды |
+| **AdminRadar** | Радар для админов, `/radar` |
+| **DiscordWebhook** | Join/leave/death в Discord |
+| **ServerNotifications** | Уведомления в Discord / Telegram / VK на выбор |
+| **RecycleBonus** | Множитель выхода при переработке |
+| **Suicide** | `/suicide` с кулдауном |
+| **GodMode** | `/god` для админов |
+| **RemoveTool** | `/remove` — удаление entity |
 
 ---
 
